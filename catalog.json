@@ -1,0 +1,13 @@
+{
+  "snapshotId": "spioniro-1.6.0",
+  "items": [
+    {
+      "id": "spioniro-golubiro",
+      "title": "Spioniro Golubiro (Baba ultimate pigeon)",
+      "availability": "available",
+      "isNsfw": false,
+      "detailUrl": "./mods/spioniro-golubiro.json"
+    }
+  ],
+  "nextUrl": null
+}

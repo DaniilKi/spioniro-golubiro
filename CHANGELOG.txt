@@ -1,0 +1,50 @@
+1.6.0 (2026-11-30)
+- Bench pigeon: bigger beak and muzzle. The beak is longer, wider, deeper and
+  hooks downward, and the mouth is shut.
+- Bench pigeon: the sunglasses now rest on the beak ridge just behind the tip
+  (they used to hang in the air in front of it). They sit lower, so the eyes
+  look over the frame; the frame is a little narrower and the arms end in an
+  ear hook behind the eye.
+- Bench pigeon: every detail level wears the glasses in the same place.
+- Bench pigeon: the hat sits down on the head, with no air under the brim.
+
+1.5.0 (2026-11-30)
+- Bench pigeon: the coat is rebuilt as a trench coat. It now has sleeves (the
+  upper wing is coat-coloured down to the elbow), notched lapels, a tall
+  turned-up collar with a dark lining, a wide belt with a square buckle, a
+  double-breasted front with four buttons, a seam across the back and a
+  longer skirt that hangs from the waist and opens around the tail.
+- Bench pigeon: calmer tan colours; the camera is smaller and sits on the
+  chest above the belt. The camera strap is gone.
+- The far-distance versions of the bench pigeon keep the sleeves and belt.
+
+1.4.0 (2026-11-30)
+- Bench pigeon: new wayfarer sunglasses worn low on the beak. The pigeon's own
+  eyes are kept and stay visible from the side, from above and over the frame.
+- Bench pigeon: smaller hat set higher, larger turned-up collar, wider lapels.
+  The camera strap and the coat buttons are gone (they cut through the lapels
+  or sat hidden behind the camera).
+- The stand-alone pigeon file (baba_pigeon.vmdl_c) is no longer replaced: it
+  cannot hold the outfit and its eyes within the game's size limits.
+
+1.3.0 (2026-11-30)
+- Baba's bench pigeon now wears the spy outfit too (hat, sunglasses, coat,
+  camera), folded and open wings, all detail levels. It stays on its own
+  bones, so it animates as before. Replaces Baba's hero model file.
+
+1.2.1 (2026-11-30)
+- Removed the stand-alone metal texture from the mod: the transform pigeon
+  does not use it, but Baba's homing-pigeon effect does. Those pigeons are
+  stock again. The mod now holds 4 files, all for the transform pigeon.
+
+1.2.0 (2026-11-30)
+- Clipping pass: wings no longer cut through the coat, body feathers no
+  longer poke through it, camera strap clear of the lens, buttons and buckle
+  re-seated. Coat pockets removed.
+
+1.1.0 (2026-11-30)
+- Added the spy fedora (all 3 LODs).
+
+1.0.0 (2026-11-30)
+- First release. Replaces Baba's ultimate transform pigeon (3 LODs) and its
+  colour, normal/roughness, AO and metal textures.

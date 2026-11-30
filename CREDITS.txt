@@ -1,0 +1,10 @@
+Spioniro Golubiro mod for Deadlock
+- Model edit and textures: made for this mod with Blender and custom Python
+  tools, with AI assistance (Claude). The wings, tail, legs and head are
+  Valve's original Deadlock pigeon geometry.
+- Character: "Spioniro Golubiro" (also "Spijuniro Golubiro") is an Italian /
+  Balkan "brainrot" internet meme of unknown authorship. No meme image is
+  included in this package.
+- Deadlock and its assets are (c) Valve Corporation. This is an unofficial
+  fan mod, not affiliated with or endorsed by Valve.
+- Tools: ValveResourceFormat / Source 2 Viewer (MIT), Blender (GPL).

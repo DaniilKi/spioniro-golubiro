@@ -1,0 +1,23 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "DaniilKi-spioniro-golubiro",
+  "name": "Spioniro Golubiro",
+  "gameId": "deadlock",
+  "homepageUrl": "https://DaniilKi.github.io/spioniro-golubiro/",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://DaniilKi.github.io"
+    ],
+    "downloads": [
+      "https://DaniilKi.github.io"
+    ],
+    "media": [
+      "https://DaniilKi.github.io"
+    ]
+  }
+}

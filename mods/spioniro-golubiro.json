@@ -1,0 +1,48 @@
+{
+  "id": "spioniro-golubiro",
+  "title": "Spioniro Golubiro (Baba ultimate pigeon)",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "Baba's ultimate now turns enemies into **Spioniro Golubiro**, the spy pigeon: fedora, black square sunglasses, tan trench coat and a camera. The pigeon Baba carries on her bench wears the same outfit.\n\n- Client-side only: only you see it. Animations, hitboxes, sounds and gameplay data are not touched.\n- Replaces `baba_pigeon_transform`, the 8 pigeon meshes inside `baba.vmdl_c`, and their textures.\n- **Conflicts:** any Baba hero skin (it replaces `baba.vmdl_c` too) and any other Baba pigeon replacement. Use one or the other.\n- Built for game build 27020837. A game update that changes Baba's model needs a rebuilt version; if Baba looks broken, disable the mod.\n- Checked with offline tools and renders. Not yet confirmed inside the running game.\n- **AI-assisted art:** the hat, coat, glasses, camera and textures were made with Blender and Python tools with AI assistance (Claude). The wings, tail, legs and head are Valve's original pigeon geometry.\n\nUnofficial fan mod, not affiliated with or endorsed by Valve.",
+  "descriptionFormat": "markdown",
+  "author": "DaniilKi",
+  "hero": "baba",
+  "contentType": "skins",
+  "tags": [
+    "baba",
+    "pigeon",
+    "model replacement",
+    "meme",
+    "ai-assisted"
+  ],
+  "homepageUrl": "https://DaniilKi.github.io/spioniro-golubiro/",
+  "images": [
+    "../media/preview_bench_pigeon.png",
+    "../media/preview_rest.png",
+    "../media/preview_flight.png",
+    "../media/preview_flight_rear.png"
+  ],
+  "release": {
+    "id": "v1.6.0",
+    "contentRevision": "v1.6.0-295cd403205f",
+    "version": "1.6.0",
+    "changelog": "1.6.0 (2026-11-30)\n- Bench pigeon: bigger beak and muzzle. The beak is longer, wider, deeper and\n  hooks downward, and the mouth is shut.\n- Bench pigeon: the sunglasses now rest on the beak ridge just behind the tip\n  (they used to hang in the air in front of it). They sit lower, so the eyes\n  look over the frame; the frame is a little narrower and the arms end in an\n  ear hook behind the eye.\n- Bench pigeon: every detail level wears the glasses in the same place.\n- Bench pigeon: the hat sits down on the head, with no air under the brim.",
+    "artifacts": [
+      {
+        "id": "spioniro-zip",
+        "filename": "spioniro-golubiro_v1.6.0.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/spioniro-golubiro_v1.6.0.zip"
+        },
+        "size": 18830907,
+        "hashes": {
+          "sha256": "295cd403205f78a136eedccd6a6e252eb41460cc48f43e83f5eaf8a4e3783473"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}
